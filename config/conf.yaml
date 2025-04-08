@@ -1,0 +1,13 @@
+"mid_dim_1": 512
+"mid_dim_2": 256
+"latent_dim": 128
+"num_cluster": 9
+"top_k": 5
+"alpha": 0.3
+"num_epoch": 2100
+"update_t": 300
+"statis": "ZINB"
+"EM_iter": 50
+"input_path": "../dataset/dropout_50_percent.csv"
+"output_path": "../output/scGCImpute_imp.csv"
+"save_mtx_path": "../output/constraint_matrix.csv"
